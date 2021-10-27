@@ -1,0 +1,1 @@
+This outlines the creation process and standards for Kamino articles.
