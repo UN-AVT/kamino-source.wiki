@@ -5,19 +5,19 @@ This outlines the creation process and standards for Kamino articles.
 The header includes parameters needed to render the HTML output to the website standard, including CSS styling and HTML fragments for enabling google analytics, header, and footer.
 
 `
-pagetitle: "World Electricity Production"
-output: 
-  html_document:
-    theme: lumen
-    css: "../../../z-assemblers/assets/styles/content.css"
-    df_print: paged
-    mathjax: NULL
-    code_folding: show
-    include:
-      in_header: ["../../../z-assemblers/fragments/google-analytics.html", "../../../z-assemblers/fragments/header.html"]
-      after_body: "../../../z-assemblers/fragments/footer.html"
-    self_contained: false
-    lib_dir: "vendor"
+pagetitle: "World Electricity Production"  
+output:  
+  html_document:  
+    theme: lumen  
+    css: "../../../z-assemblers/assets/styles/content.css"  
+    df_print: paged  
+    mathjax: NULL  
+    code_folding: show  
+    include:  
+      in_header: ["../../../z-assemblers/fragments/google-analytics.html", "../../../z-assemblers/fragments/header.html"]  
+      after_body: "../../../z-assemblers/fragments/footer.html"  
+    self_contained: false  
+    lib_dir: "vendor"  
 `
 
 # Set-up Chunk
