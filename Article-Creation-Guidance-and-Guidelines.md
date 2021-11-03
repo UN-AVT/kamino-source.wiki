@@ -108,6 +108,18 @@ Or in bibtex format:
 </pre>
 ```
 
+# Push to Production
+
+When an article is ready for production, to be migrated to the web platform, this chunk is manually run.  It will move the HTML file and masthead image to the appropriate web directory.  It will then remove the HTML file and vendor folder from the source folder.
+
+```
+...{r, echo=FALSE, eval=FALSE, message=FALSE, warning=FALSE, class.source='fold-hide'}
+# eval = FALSE as default; run manually as chunk
+# PUSH TO PRODUCTION
+source("../../../z-scripts/create_production_output.R", local = knitr::knit_global())
+...
+```
+
 # Footer
 
 A snippet of javascript code is needed for footer placement.
