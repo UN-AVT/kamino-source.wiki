@@ -5,19 +5,19 @@ This outlines the creation process and standards for Kamino articles.
 The header includes parameters needed to render the HTML output to the website standard, including CSS styling and HTML fragments for enabling google analytics, header, and footer.
 
 ```
-pagetitle: "World Electricity Production"<br/><br/>
-output:<br/><br/>
-  html_document:<br/><br/>
-    theme: lumen<br/><br/>
-    css: "../../../z-assemblers/assets/styles/content.css"<br/><br/>
-    df_print: paged<br/><br/>
-    mathjax: NULL<br/><br/>
-    code_folding: show<br/><br/>
-    include:<br/><br/>
-      in_header: ["../../../z-assemblers/fragments/google-analytics.html", "../../../z-assemblers/fragments/header.html"]<br/><br/>
-      after_body: "../../../z-assemblers/fragments/footer.html"<br/><br/>
-    self_contained: false<br/><br/>
-    lib_dir: "vendor"<br/><br/>
+pagetitle: "World Electricity Production"
+output:
+  html_document:
+    theme: lumen
+    css: "../../../z-assemblers/assets/styles/content.css"
+    df_print: paged
+    mathjax: NULL
+    code_folding: show
+    include:
+      in_header: ["../../../z-assemblers/fragments/google-analytics.html", "../../../z-assemblers/fragments/header.html"]
+      after_body: "../../../z-assemblers/fragments/footer.html"
+    self_contained: false
+    lib_dir: "vendor"
 ```
 
 # Set-up Chunk
@@ -30,8 +30,10 @@ options(scipen = 999) ## To disable scientific notation
 rm(list = ls(all.names = TRUE)) # will clear all objects including hidden objects.
 gc() #free up memory and report the memory usage.
 
+# Load needed libraries
 library(x)
 library(y)
+
 ```
 And for cases with plots, we include the standard font:
 
@@ -58,7 +60,7 @@ INGEST
 The front matter includes a title, subtitle, masthead image, quote, and horizontal line.
 
 ```
-# Article Title (the thematic subject of content)
+# Article Title (the thematic subject of the content)
 ## Article SubTitle (the task and method)
 
 ...{r, out.width="60%", fig.align="center", fig.cap="Photo by XXX XXXX on Unsplash"}
