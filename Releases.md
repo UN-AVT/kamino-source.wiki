@@ -1,0 +1,3 @@
+Releases will be created periodically to provide __reusable solutions__ for all activities, subactivities, tasks, and methods.  A __zip file__ will be created for each activity, with all code sources (Rmds) and supporting data (archetypes).  These sources will be __without aesthetics__ -- CSS, HTML fragments, and image assets are removed to enable reuse of the code for projects.
+
+See releases from the main page for the current packages available.
