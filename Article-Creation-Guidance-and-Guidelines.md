@@ -90,10 +90,11 @@ Sections are declared with H3 and H4 tags.
 References are cited inline:
 
 ```
-* Narrative and Data Source: Child Labor, Our World in Data, https://ourworldindata.org/child-labor
+* Narrative sources: The Narrative Source, [GO](https://github.com/UN-AVT/kamino-source){target="_blank"}
+* Data sources: The Data Source, [GO](https://github.com/UN-AVT/kamino-source){target="_blank"}
 ```
 
-Or in bibtex format:
+Or in BibTeX format:
 
 ```
 <pre>
