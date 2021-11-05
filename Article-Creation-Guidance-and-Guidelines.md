@@ -78,11 +78,64 @@ knitr::include_graphics(masthead, dpi=72)
 
 # Article Content
 
+## Sections
+
 Sections are declared with H3 and H4 tags.
 
 ```
 ### Section
 #### SubSection
+```
+
+## HTML tags styled by CSS
+
+A few HTML tags have styling to provide additional options for representing text in articles.
+
+A side note <aside> and underline <u>:
+
+```
+<aside>
+<p>A note of reference that is set in the __side margin__ or a page usually in <u>_smaller type_</u> than the text.</p>
+</aside>
+```
+
+Highlighting text with <mark>
+
+```
+<mark>highlighted text</mark>
+```
+
+Styling for inline code using <kdb>
+
+```
+<kbd>ggplot()</kbd>
+```
+
+There are also a few options for showing additional details.  Such as a tip block...
+
+```
+<details class="tip">
+  <summary>✱ Tip</summary>
+  a small but useful piece of practical advice.
+</details>
+```
+
+a reminder...
+
+```
+<details class="reminder">
+  <summary>⚑ Reminder</summary>
+  a thing that causes someone to remember something.
+</details>
+```
+
+...or a technical note
+
+```
+<details class="technical">
+  <summary>⚙ Technical</summary>
+  relating to a particular subject, art, or craft, or its techniques.
+</details>
 ```
 
 # Citing References
