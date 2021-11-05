@@ -76,6 +76,12 @@ knitr::include_graphics(masthead, dpi=72)
 ***
 ```
 
+In addition to the figure caption, you can also add figure subtext.
+
+```
+<div class="figure-text">A smile from Pune, India</div>
+```
+
 # Article Content
 
 ## Sections
