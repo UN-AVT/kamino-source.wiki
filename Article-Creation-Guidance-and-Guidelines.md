@@ -95,7 +95,7 @@ A side note <aside> and <u>underline</u>:
 
 ```
 <aside>
-<p>A note of reference that is set in the __side margin__ or a page usually in <u>_smaller type_</u> than the text.</p>
+<p>A note of reference that is set in the side margin.</p>
 </aside>
 ```
 
