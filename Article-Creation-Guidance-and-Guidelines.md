@@ -91,7 +91,7 @@ Sections are declared with H3 and H4 tags.
 
 A few HTML tags have styling to provide additional options for representing text in articles.
 
-A side note <aside> and underline <u>:
+A side note <aside> and <u>underline</u>:
 
 ```
 <aside>
@@ -99,13 +99,13 @@ A side note <aside> and underline <u>:
 </aside>
 ```
 
-Highlighting text with <mark>
+Highlighting <mark>text</mark>
 
 ```
 <mark>highlighted text</mark>
 ```
 
-Styling for inline code using <kdb>
+Styling for inline <kdb>code</kbd>
 
 ```
 <kbd>ggplot()</kbd>
