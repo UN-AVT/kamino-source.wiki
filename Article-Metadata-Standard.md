@@ -8,5 +8,6 @@ To enable optimal __search indexing__ and __retrieval__, all articles are associ
 * __KEYWORDS__: panda zoo china
 * __SYNTAX__: replace is.na unique
 * __SOURCES__: Giant Panda Global
+* __LAST_UPDATE__: ISO Date
 
 The entries are __not case-sensitive__. Multiple entries are __separated by spaces__; use of a __hyphen__ will retain a phrase when needed.  Syntax is added as the command __keyword__ and parenthesis should not be included.
