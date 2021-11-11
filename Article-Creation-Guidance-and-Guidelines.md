@@ -20,6 +20,8 @@ output:
     lib_dir: "vendor"
 ```
 
+Important: take note of the title, entered as the name of the article.
+
 # Set-up Chunk
 
 ```
