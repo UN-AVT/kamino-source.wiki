@@ -95,6 +95,15 @@ Sections are declared with H3 and H4 tags.
 #### SubSection
 ```
 
+## Figures (from data-driven visualizations)
+
+All figures should be rendered via the library ggirafe.  In cases when it is not possible, the output should be svg.  Figure code blocks should be given a width of 100% -> out.width = "100%".  The girafe output should use a consistent aspect ratio of 16:9, 16:12, or 16:16, and be sized appropriately via the width parameter.
+
+```
+girafe(ggobj = v1, width_svg = 16, height_svg = 9,
+      options = list(opts_sizing(rescale = TRUE, width = 0.8)))
+```
+
 ## HTML tags styled by CSS
 
 A few HTML tags have styling to provide additional options for representing text in articles.
